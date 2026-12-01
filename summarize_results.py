@@ -1,0 +1,127 @@
+import csv
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+RUNS = ROOT / "runs"
+
+SYSTEMS = [
+    ("Qwen 2.5 7B", "qwen_d3", RUNS / "qwen_d2_test/metrics.json"),
+    ("Llama 3.1 8B", "llama_d3", RUNS / "llama_d2_test/metrics.json"),
+    ("V1 + Qwen", "v1_d3", RUNS / "v1/d2_test.json"),
+    ("V2", "v2_d3", RUNS / "v2/d2_test.json"),
+    ("V3", "v3_d3", RUNS / "v3/d2_test.json"),
+]
+
+
+def load(path):
+    if not path.exists():
+        return None
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def rate(value):
+    if value is None:
+        return "—"
+    if not isinstance(value, (int, float)) or not 0 <= value <= 1:
+        raise ValueError(f"Некорректная метрика: {value}")
+    return f"{value * 100:.1f}%"
+
+
+def mrr(value):
+    if value is None:
+        return "—"
+    rate(value)  # Проверка диапазона.
+    return f"{value:.3f}"
+
+
+def main():
+    d3_summary = load(RUNS / "d3_summary.draft.json") or []
+    d3_by_system = {item["system"]: item for item in d3_summary}
+    if len(d3_by_system) != len(d3_summary):
+        raise ValueError("Повторные системы в сводке D3")
+
+    headers = [
+        "Система", "D1", "D2 N",
+        "Recall@3 ↑", "Recall@5 ↑", "MRR@5 ↑",
+        "D3 N", "Корректная реакция ↑",
+        "Галлюцинации ↓", "Статус D3",
+    ]
+    table = []
+    provenance = []
+
+    for name, key, d2_path in SYSTEMS:
+        d2 = load(d2_path)
+        d3 = d3_by_system.get(key)
+
+        if d2:
+            if d2["questions"] != 12:
+                raise ValueError(f"{name}: ожидалось 12 тестовых вопросов D2")
+            if d2.get("format_errors", 0):
+                print(
+                    f"Внимание: {name}, ошибок формата D2: "
+                    f"{d2['format_errors']}"
+                )
+
+        if d3 and d3["n"] != 12:
+            raise ValueError(f"{name}: ожидалось 12 тестовых вопросов D3")
+
+        row = [
+            name,
+            "—",
+            str(d2["questions"]) if d2 else "—",
+            rate(d2.get("recall_at_3")) if d2 else "—",
+            rate(d2.get("recall_at_5")) if d2 else "—",
+            mrr(d2.get("mrr_at_5")) if d2 else "—",
+            str(d3["n"]) if d3 else "—",
+            rate(d3["pass_rate"]) if d3 else "—",
+            rate(d3["hallucination_rate"]) if d3 else "—",
+            "Черновик" if d3 else "Нет оценки",
+        ]
+        table.append(row)
+        provenance.append({
+            "system": name,
+            "d2_source": str(d2_path.relative_to(ROOT)) if d2 else None,
+            "d3_source": "runs/d3_summary.draft.json" if d3 else None,
+            "d3_key": key if d3 else None,
+        })
+
+    output = RUNS / "summary"
+    output.mkdir(parents=True, exist_ok=True)
+
+    # UTF-8 BOM помогает Excel правильно открыть кириллицу.
+    with (output / "results.csv").open(
+        "w", encoding="utf-8-sig", newline=""
+    ) as file:
+        writer = csv.writer(file)
+        writer.writerow(headers)
+        writer.writerows(table)
+
+    markdown = [
+        "# Результаты тестовых прогонов",
+        "",
+        "| " + " | ".join(headers) + " |",
+        "| " + " | ".join(["---"] * len(headers)) + " |",
+        *["| " + " | ".join(row) + " |" for row in table],
+        "",
+        "- D3: предложенная разметка, требуется проверка вторым участником.",
+        "- D2: RAG ищет в PDF; бейзлайны получают только перечень документов.",
+        "- Прочерк означает отсутствие оценки, а не нулевой результат.",
+        "- D1 пока не подключён к этой сводке.",
+        "- Dev-наборы исключены. Настройки систем могут различаться.",
+        "",
+    ]
+    (output / "results.md").write_text(
+        "\n".join(markdown), encoding="utf-8"
+    )
+    (output / "sources.json").write_text(
+        json.dumps(provenance, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+
+    print("\n".join(markdown))
+    print(f"Файлы сохранены: {output}")
+
+
+if __name__ == "__main__":
+    main()
