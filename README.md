@@ -44,6 +44,46 @@ OLLAMA_MODELS="$PWD/models/ollama" OLLAMA_HOST=127.0.0.1:11434 OLLAMA_NO_CLOUD=1
 
 Постраничный корпус `data/pages.jsonl` и фрагменты `data/chunks.jsonl` доступны остальным версиям. Для выдачи сырых фрагментов по косинусному сходству используйте `get_index().search(question, top_k=10, unique_pages=False, use_metadata=False, translate_query=False)` из `rag_v1.answer`. [Сравнение вариантов поиска и результаты V1](V1_RESULTS.md)
 
+## Версии V2–V5 (пакет rag_extra)
+
+Все версии используют общий корпус (`data/pages.jsonl`, `data/chunks.jsonl`), общий dense-индекс V1,
+общую генерацию `rag_v1.answer.generate()` с одинаковым бюджетом контекста (1200 токенов) и единый
+интерфейс `answer(question, system_id, *, llm=None)`. `qa_backend.py` маршрутизирует v1–v5.
+
+| Версия | Алгоритм поиска |
+|---|---|
+| v2 · Hybrid | BM25 (`rank_bm25`, токены с номерами разделов вида `7.3`, `2024/07`) + dense-выдача, объединение через Reciprocal Rank Fusion (k=60, по 30 кандидатов на канал), дедупликация до 5 уникальных страниц |
+| v3 · Parent–child | Поиск по коротким фрагментам (10 дочерних), в LLM уходит родительская страница целиком |
+| v4 · Hybrid + reranker | 50 hybrid-кандидатов переранжируются мультиязычным cross-encoder `jina-reranker-v2-base-multilingual` (ONNX int8, CPU), запрос остаётся на русском |
+| v5 · Декомпозиция | LLM делит вопрос на ≤3 подвопроса, по каждому hybrid-поиск (3 страницы), слияние round-robin до 5 страниц, единый ответ |
+
+Перевод русского запроса для поиска выполняет локальная Ollama (`rag_v1.query`). На этой машине
+установлена `qwen2.5vl:7b`, поэтому задавайте `OLLAMA_MODEL=qwen2.5vl:7b` (и `QA_OLLAMA_MODEL` для демо).
+Reranker скачивается в `models/jina-reranker-v2-base-multilingual/` (`onnx/model_quantized.onnx` →
+`model.onnx` и `tokenizer.json` с HuggingFace).
+
+```bash
+python -m rag_extra search "Где описано, что UNOPS делает с заявками после срока подачи?" --system v2
+python -m rag_extra answer "Каков порог RFQ у Секретариата ООН?" --system v3
+python -m rag_extra evaluate benchmark/d2_test.jsonl --system v2
+python -m rag_extra dev benchmark/d2_dev.jsonl --systems v2,v3,v4,v5 --top-k 3,5
+```
+
+Эксперимент на dev-наборе (9 вопросов, `results/v2_v3_dev.json`, `results/v4_v5_dev.json`):
+recall@5 = 0.889 у v2/v3/v5, MRR@5: v3/v5 = 0.833, v2 = 0.759; v4 (int8 reranker) = 0.778/0.574 —
+переранжирование на этом наборе ухудшает выдачу. Общий промах всех версий — dev-s07 (§11.4.2 Types of
+LTAs, стр. 133): фрагмент лежит на ~400-м месте dense из-за несовпадения лексики запроса и текста.
+top_k=3 и top_k=5 дают одинаковый recall (все найденные эталоны попадают в первую тройку).
+
+## GigaChat (API-режим демо)
+
+`gigachat.py` добавляет режим «GigaChat API» в переключатель моделей (`llm.configured_model`,
+`app.py`). Токен OAuth обновляется автоматически (живёт 30 минут). Настройки в
+`.streamlit/secrets.toml`: `GIGACHAT_AUTH_KEY` (одна Base64-строка «Ключ авторизации» из кабинета,
+без точек), `GIGACHAT_SCOPE`, `GIGACHAT_MODEL`. TLS серверов Сбера требует CA Минцифры:
+`models/russian_trusted_ca_bundle.pem` (root + sub CA с gu-st.ru). Ключ в формате
+`base64(uuid).secret` сервером не принимается — нужен именно готовый ключ авторизации из кабинета.
+
 ## Подключение ассистентов команды
 
 Положите Python-модуль с реализациями в корень проекта и задайте его имя в `QA_BACKEND_MODULE`. Например, для `qa_backend.py` выполните:

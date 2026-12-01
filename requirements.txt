@@ -4,3 +4,4 @@ numpy==2.2.6
 onnxruntime==1.23.2
 pypdf==6.5.0
 tokenizers==0.22.1
+rank_bm25==0.2.2

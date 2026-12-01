@@ -41,6 +41,10 @@ class ChatModel:
 
 
 def configured_model(mode, setting):
+    if mode == "gigachat":
+        from gigachat import configured_gigachat
+
+        return configured_gigachat(setting)
     if mode == "ollama":
         model = setting("QA_OLLAMA_MODEL")
         base_url = setting("QA_OLLAMA_BASE_URL") or "http://127.0.0.1:11434/v1"

@@ -18,7 +18,7 @@ DEFAULT_SYSTEMS = {
     "v2": "V2 · Hybrid RAG",
     "v3": "V3 · Parent–child RAG",
 }
-MODEL_MODES = {"ollama": "Локальная Ollama", "api": "Через API"}
+MODEL_MODES = {"ollama": "Локальная Ollama", "api": "Через API", "gigachat": "GigaChat API"}
 STYLE = """
 <style>
     .block-container { max-width: 62rem; padding-top: 3.5rem; }
