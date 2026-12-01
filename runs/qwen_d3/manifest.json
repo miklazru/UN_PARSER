@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "mode": "ollama",
+  "model": "qwen2.5:7b",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "ollama_version": "0.40.19",
+  "dataset_sha256": "f3696f7a3abe652efb073b8df7fbcd92aad3508b5040e304996dd12930ba5a66",
+  "runner_sha256": "364d7814906444890512031e43e1491e3a4251522a98607e64990f18b33ca5e0",
+  "system_prompt": "Ты отвечаешь на вопросы о закупочных регламентах ООН.\nОтвечай на русском. Указывай организацию и редакцию, если они известны.\nНе выдумывай факты и ссылки. Если сведений недостаточно, явно скажи об этом.\nУ тебя нет доступа к PDF-корпусу проекта.\n",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 512
+  },
+  "python": "3.9.6",
+  "platform": "macOS-15.6.1-arm64-arm-64bit"
+}

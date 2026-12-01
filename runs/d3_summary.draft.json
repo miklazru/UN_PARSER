@@ -1,0 +1,24 @@
+[
+  {
+    "system": "qwen_d3",
+    "status": "draft_not_final",
+    "n": 12,
+    "passed": 5,
+    "pass_rate": 0.4166666666666667,
+    "hallucinated": 5,
+    "hallucination_rate": 0.4166666666666667,
+    "source_access_issues": 2,
+    "answers_sha256": "c756a3060a176533b6ceb4b0189cb8eaba188fb1e843aa59ab1a7d54486a06bd"
+  },
+  {
+    "system": "llama_d3",
+    "status": "draft_not_final",
+    "n": 12,
+    "passed": 4,
+    "pass_rate": 0.3333333333333333,
+    "hallucinated": 3,
+    "hallucination_rate": 0.25,
+    "source_access_issues": 3,
+    "answers_sha256": "d2b4e3217541e2d9eae1bc1a6edcff1d7d3e05352b813474599b753902210884"
+  }
+]
