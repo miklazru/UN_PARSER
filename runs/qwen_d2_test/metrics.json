@@ -1,0 +1,83 @@
+{
+  "model": "qwen2.5:7b",
+  "questions": 12,
+  "format_errors": 0,
+  "recall_at_3": 0.0,
+  "recall_at_5": 0.0,
+  "mrr_at_5": 0.0,
+  "answers_sha256": "f9085099aef5ba0a13b9cadb68817bddf1ef8e5ce62ceca2b13e634d4ec0991b",
+  "results": [
+    {
+      "id": "d2-01",
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "id": "d2-02",
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "id": "d2-03",
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "id": "d2-04",
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "id": "d2-05",
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "id": "d2-06",
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "id": "d2-07",
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "id": "d2-08",
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "id": "d2-09",
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "id": "d2-10",
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "id": "d2-11",
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "mrr_at_5": 0
+    },
+    {
+      "id": "d2-12",
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "mrr_at_5": 0
+    }
+  ]
+}

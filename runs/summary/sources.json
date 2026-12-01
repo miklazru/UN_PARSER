@@ -1,0 +1,32 @@
+[
+  {
+    "system": "Qwen 2.5 7B",
+    "d2_source": "runs/qwen_d2_test/metrics.json",
+    "d3_source": "runs/d3_summary.draft.json",
+    "d3_key": "qwen_d3"
+  },
+  {
+    "system": "Llama 3.1 8B",
+    "d2_source": "runs/llama_d2_test/metrics.json",
+    "d3_source": "runs/d3_summary.draft.json",
+    "d3_key": "llama_d3"
+  },
+  {
+    "system": "V1 + Qwen",
+    "d2_source": "runs/v1/d2_test.json",
+    "d3_source": "runs/d3_summary.draft.json",
+    "d3_key": "v1_d3"
+  },
+  {
+    "system": "V2",
+    "d2_source": null,
+    "d3_source": null,
+    "d3_key": null
+  },
+  {
+    "system": "V3",
+    "d2_source": null,
+    "d3_source": null,
+    "d3_key": null
+  }
+]
