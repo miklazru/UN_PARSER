@@ -1,0 +1,350 @@
+{
+  "questions": 9,
+  "recall_at_3": 0.8888888888888888,
+  "recall_at_5": 0.8888888888888888,
+  "mrr_at_5": 0.8888888888888888,
+  "results": [
+    {
+      "id": "dev-s01",
+      "ranked_pages": [
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 85,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=85",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        },
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 76,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=76",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        },
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 70,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=70",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        },
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 69,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=69",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        },
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 68,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=68",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        }
+      ],
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "id": "dev-s02",
+      "ranked_pages": [
+        {
+          "doc_id": "unops_pm_rev7",
+          "pdf_page": 92,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=92",
+          "local_pdf": "pdfs/unops_pm_rev7.pdf"
+        },
+        {
+          "doc_id": "unops_pm_rev7",
+          "pdf_page": 96,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=96",
+          "local_pdf": "pdfs/unops_pm_rev7.pdf"
+        },
+        {
+          "doc_id": "unops_pm_rev7",
+          "pdf_page": 145,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=145",
+          "local_pdf": "pdfs/unops_pm_rev7.pdf"
+        },
+        {
+          "doc_id": "unops_pm_rev7",
+          "pdf_page": 88,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=88",
+          "local_pdf": "pdfs/unops_pm_rev7.pdf"
+        },
+        {
+          "doc_id": "unops_pm_rev7",
+          "pdf_page": 90,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=90",
+          "local_pdf": "pdfs/unops_pm_rev7.pdf"
+        }
+      ],
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "id": "dev-s03",
+      "ranked_pages": [
+        {
+          "doc_id": "unops_ar_2024_07",
+          "pdf_page": 9,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=9",
+          "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+        },
+        {
+          "doc_id": "unops_ar_2024_07",
+          "pdf_page": 10,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=10",
+          "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+        },
+        {
+          "doc_id": "unops_ar_2024_07",
+          "pdf_page": 1,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=1",
+          "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+        },
+        {
+          "doc_id": "unops_ar_2024_07",
+          "pdf_page": 2,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=2",
+          "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+        },
+        {
+          "doc_id": "unops_ar_2024_07",
+          "pdf_page": 6,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=6",
+          "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+        }
+      ],
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "id": "dev-s04",
+      "ranked_pages": [
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 119,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=119",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        },
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 164,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=164",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        },
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 111,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=111",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        },
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 13,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=13",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        },
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 7,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=7",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        }
+      ],
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "id": "dev-s05",
+      "ranked_pages": [
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 51,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=51",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        },
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 169,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=169",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        },
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 42,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=42",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        },
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 63,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=63",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        },
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 18,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=18",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        }
+      ],
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "id": "dev-s06",
+      "ranked_pages": [
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 104,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=104",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        },
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 149,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=149",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        },
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 102,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=102",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        },
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 107,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=107",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        },
+        {
+          "doc_id": "un_secretariat_pm_2024",
+          "pdf_page": 120,
+          "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=120",
+          "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+        }
+      ],
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "id": "dev-s07",
+      "ranked_pages": [
+        {
+          "doc_id": "unops_pm_rev7",
+          "pdf_page": 132,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=132",
+          "local_pdf": "pdfs/unops_pm_rev7.pdf"
+        },
+        {
+          "doc_id": "unops_pm_rev7",
+          "pdf_page": 55,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=55",
+          "local_pdf": "pdfs/unops_pm_rev7.pdf"
+        },
+        {
+          "doc_id": "unops_pm_rev7",
+          "pdf_page": 188,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=188",
+          "local_pdf": "pdfs/unops_pm_rev7.pdf"
+        },
+        {
+          "doc_id": "unops_pm_rev7",
+          "pdf_page": 184,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=184",
+          "local_pdf": "pdfs/unops_pm_rev7.pdf"
+        },
+        {
+          "doc_id": "unops_pm_rev7",
+          "pdf_page": 163,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=163",
+          "local_pdf": "pdfs/unops_pm_rev7.pdf"
+        }
+      ],
+      "recall_at_3": 0.0,
+      "recall_at_5": 0.0,
+      "mrr_at_5": 0.0
+    },
+    {
+      "id": "dev-s08",
+      "ranked_pages": [
+        {
+          "doc_id": "unops_ar_2024_07",
+          "pdf_page": 13,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=13",
+          "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+        },
+        {
+          "doc_id": "unops_ar_2024_07",
+          "pdf_page": 1,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=1",
+          "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+        },
+        {
+          "doc_id": "unops_ar_2024_07",
+          "pdf_page": 12,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=12",
+          "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+        },
+        {
+          "doc_id": "unops_ar_2024_07",
+          "pdf_page": 4,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=4",
+          "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+        },
+        {
+          "doc_id": "unops_ar_2024_07",
+          "pdf_page": 10,
+          "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=10",
+          "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+        }
+      ],
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    },
+    {
+      "id": "dev-s09",
+      "ranked_pages": [
+        {
+          "doc_id": "ungm_pph_2022",
+          "pdf_page": 133,
+          "url": "https://www.ungm.org/Shared/KnowledgeCenter/Document?documentId=1294233&widgetId=3518#page=133",
+          "local_pdf": "pdfs/ungm_pph_2022.pdf"
+        },
+        {
+          "doc_id": "ungm_pph_2022",
+          "pdf_page": 211,
+          "url": "https://www.ungm.org/Shared/KnowledgeCenter/Document?documentId=1294233&widgetId=3518#page=211",
+          "local_pdf": "pdfs/ungm_pph_2022.pdf"
+        },
+        {
+          "doc_id": "ungm_pph_2022",
+          "pdf_page": 125,
+          "url": "https://www.ungm.org/Shared/KnowledgeCenter/Document?documentId=1294233&widgetId=3518#page=125",
+          "local_pdf": "pdfs/ungm_pph_2022.pdf"
+        },
+        {
+          "doc_id": "ungm_pph_2022",
+          "pdf_page": 123,
+          "url": "https://www.ungm.org/Shared/KnowledgeCenter/Document?documentId=1294233&widgetId=3518#page=123",
+          "local_pdf": "pdfs/ungm_pph_2022.pdf"
+        },
+        {
+          "doc_id": "ungm_pph_2022",
+          "pdf_page": 134,
+          "url": "https://www.ungm.org/Shared/KnowledgeCenter/Document?documentId=1294233&widgetId=3518#page=134",
+          "local_pdf": "pdfs/ungm_pph_2022.pdf"
+        }
+      ],
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0
+    }
+  ]
+}
