@@ -76,7 +76,8 @@ def main():
             str(d3["n"]) if d3 else "—",
             rate(d3["pass_rate"]) if d3 else "—",
             rate(d3["hallucination_rate"]) if d3 else "—",
-            "Черновик" if d3 else "Нет оценки",
+            ("Проверено человеком" if d3.get("status") == "human_checked"
+            else "Черновик") if d3 else "Нет оценки",
         ]
         table.append(row)
         provenance.append({
