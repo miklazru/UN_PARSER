@@ -2,12 +2,14 @@ import json
 import logging
 import os
 from importlib import import_module
+from inspect import signature
 from pathlib import Path
 from urllib.parse import urlsplit
 
 import streamlit as st
 
 from demo import SCENARIOS, demo_answer
+from llm import LLMError, configured_model
 
 
 APP_DIR = Path(__file__).parent
@@ -16,6 +18,7 @@ DEFAULT_SYSTEMS = {
     "v2": "V2 · Hybrid RAG",
     "v3": "V3 · Parent–child RAG",
 }
+MODEL_MODES = {"ollama": "Локальная Ollama", "api": "Через API"}
 STYLE = """
 <style>
     .block-container { max-width: 62rem; padding-top: 3.5rem; }
@@ -72,6 +75,16 @@ def show_answer(documents, result):
                     st.markdown(f"{rank}. {source_page(documents, hit)}")
 
 
+def setting(name):
+    value = os.getenv(name)
+    if value is None:
+        try:
+            value = st.secrets.get(name, "")
+        except FileNotFoundError:
+            return ""
+    return str(value).strip()
+
+
 def main():
     st.set_page_config(page_title="Закупки ООН · QA-ассистент", page_icon="📚")
     st.markdown(STYLE, unsafe_allow_html=True)
@@ -83,14 +96,16 @@ def main():
     )
 
     documents = json.loads((APP_DIR / "documents.json").read_text(encoding="utf-8"))
-    module_name = os.getenv("QA_BACKEND_MODULE", "").strip()
+    module_name = setting("QA_BACKEND_MODULE")
     systems = DEFAULT_SYSTEMS
     backend = None
+    supports_model_switch = False
     if module_name:
         try:
             backend = import_module(module_name)
             systems = getattr(backend, "SYSTEMS", DEFAULT_SYSTEMS)
             documents.update(getattr(backend, "DOCUMENTS", {}))
+            supports_model_switch = "llm" in signature(backend.answer).parameters
         except Exception:
             logging.exception("Failed to load QA backend")
             st.error("Не удалось загрузить модуль ассистента. Проверьте конфигурацию сервера.")
@@ -100,13 +115,26 @@ def main():
 
     histories = st.session_state.setdefault("histories", {})
     example_question = None
+    mode = None
+    llm = None
     with st.sidebar:
         system_id = st.selectbox("Версия ассистента", list(systems), format_func=systems.__getitem__)
-        history = histories.setdefault(system_id, [])
+        if supports_model_switch or backend is None:
+            mode = st.radio("Подключение модели", list(MODEL_MODES), format_func=MODEL_MODES.__getitem__)
+            if supports_model_switch:
+                try:
+                    llm = configured_model(mode, setting)
+                    st.caption(f"Модель · {llm.model}")
+                except LLMError as error:
+                    st.warning(str(error))
+            else:
+                st.caption("Выбор подключения в макете.")
+        model_unavailable = supports_model_switch and llm is None
+        history = histories.setdefault((system_id, mode), [])
         st.button("Очистить диалог", disabled=not history, on_click=history.clear)
         st.markdown("#### Примеры вопросов")
         for label, scenario in SCENARIOS.items():
-            if st.button(label, width="stretch", help=scenario["question"]):
+            if st.button(label, width="stretch", help=scenario["question"], disabled=model_unavailable):
                 example_question = scenario["question"]
         with st.expander("Документы"):
             for document in documents.values():
@@ -121,7 +149,7 @@ def main():
         else:
             show_answer(documents, message["result"])
 
-    typed_question = st.chat_input("Напишите вопрос о закупках", max_chars=2000)
+    typed_question = st.chat_input("Напишите вопрос о закупках", max_chars=2000, disabled=model_unavailable)
     question = (typed_question or example_question or "").strip()
     if not question:
         return
@@ -130,7 +158,12 @@ def main():
         st.text(question)
     try:
         with st.spinner("Ищем ответ…"):
-            result = backend.answer(question, system_id) if backend else demo_answer(question)
+            if llm is not None:
+                result = backend.answer(question, system_id, llm=llm)
+            elif backend:
+                result = backend.answer(question, system_id)
+            else:
+                result = demo_answer(question)
             answer = result["answer"].strip()
             if not answer:
                 raise ValueError("Backend returned an empty answer")
@@ -139,6 +172,9 @@ def main():
                 "citations": clean_pages(result["citations"]),
                 "ranked_pages": clean_pages(result["ranked_pages"])[:5],
             }
+    except LLMError as error:
+        st.error(str(error))
+        return
     except Exception:
         logging.exception("Failed to answer with %s", system_id)
         st.error("Не удалось получить ответ от выбранной версии. Повторите запрос или выберите другую версию.")

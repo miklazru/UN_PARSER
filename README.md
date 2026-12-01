@@ -7,7 +7,6 @@ Streamlit-интерфейс для проекта по закупочным р�
 Проверено в WSL с Python 3.10. Выполняйте команды из папки проекта.
 
 ```bash
-cd ~/HSE/UN_PROJECT
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -24,7 +23,9 @@ python -m streamlit run app.py
 QA_BACKEND_MODULE=qa_backend python -m streamlit run app.py
 ```
 
-Модуль экспортирует `answer(question, system_id)`. `question` — строка с текущим вопросом. `system_id` — ключ словаря `SYSTEMS` или одно из `v1`, `v2`, `v3` при стандартном наборе. Возвращаемый словарь имеет форму:
+Чтобы включить переключатель «Локальная Ollama / Через API», модуль экспортирует `answer(question, system_id, *, llm)`. RAG-поиск и формирование ссылок остаются в модуле. Для вызова генерации передайте в `llm.complete(messages)` обычный список сообщений `{"role": ..., "content": ...}`. Метод возвращает текст. Модули с прежней сигнатурой `answer(question, system_id)` используют собственное подключение модели.
+
+`question` — строка с текущим вопросом. `system_id` — ключ словаря `SYSTEMS` или одно из `v1`, `v2`, `v3` при стандартном наборе. Выбор RAG-версии независим от выбора модели. Возвращаемый словарь имеет форму:
 
 ```json
 {
@@ -35,6 +36,21 @@ QA_BACKEND_MODULE=qa_backend python -m streamlit run app.py
 ```
 
 `pdf_page` — физическая страница PDF с нумерацией от 1. `citations` содержит страницы, которые подтверждают ответ. `ranked_pages` содержит выдачу поиска в порядке релевантности. Оба списка могут быть пустыми. Используйте `doc_id` из `documents.json`. При необходимости модуль может объявить `DOCUMENTS` с дополнительными записями в том же формате и `SYSTEMS` со словарём `{id: название}` для списка реально подключённых версий.
+
+### Настройки моделей
+
+Параметры читаются из переменных окружения или из `.streamlit/secrets.toml`. Заполните значения для нужных режимов. Для Ollama используйте точное имя установленной модели из `ollama list`. API-режим вызывает `/chat/completions` у OpenAI-совместимого провайдера по HTTPS.
+
+```toml
+QA_BACKEND_MODULE = "qa_backend"
+QA_OLLAMA_MODEL = "имя-модели-в-ollama"
+QA_OLLAMA_BASE_URL = "http://127.0.0.1:11434/v1"
+QA_API_MODEL = "имя-модели-у-провайдера"
+QA_API_BASE_URL = "https://your-provider.example/v1"
+QA_API_KEY = "ключ"
+```
+
+В режиме API запрос и контекст, который RAG добавит в `messages`, отправляются провайдеру. В режиме Ollama Streamlit обращается к настроенному серверу Ollama. Значение `127.0.0.1` подходит, когда Ollama и Streamlit запущены в одном окружении, например в одном WSL.
 
 ## Онлайн-демо
 
