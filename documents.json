@@ -1,25 +1,38 @@
 {
   "un_secretariat_pm_2024": {
     "title": "Секретариат ООН · Procurement Manual",
+    "organization": "Секретариат ООН",
+    "embedding_title": "UN Secretariat • United Nations Procurement Manual • revised 30 June 2024",
     "edition": "Редакция от 30 июня 2024 года",
-    "url": "https://www.un.org/Depts/ptd/sites/www.un.org.Depts.ptd/files/files/attachment/page/pdf/pm.pdf"
+    "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf",
+    "pdf_pages": 174,
+    "scope": "Правила закупок Секретариата ООН."
   },
   "unops_pm_rev7": {
     "title": "UNOPS · Procurement Manual",
+    "organization": "UNOPS",
+    "embedding_title": "UNOPS • Procurement Manual • Rev. 7",
     "edition": "Revision 7",
     "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf",
-    "pdf_pages": 195
+    "pdf_pages": 195,
+    "scope": "Базовое руководство UNOPS. Изменённые положения сверять с поправкой 2024/07."
   },
   "unops_ar_2024_07": {
     "title": "UNOPS · Authoritative Revision 2024/07",
+    "organization": "UNOPS",
+    "embedding_title": "UNOPS • Authoritative Revision 2024/07 • Immediate Changes to Procurement Policy",
     "edition": "Поправка от 20 сентября 2024 года",
     "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf",
-    "pdf_pages": 20
+    "pdf_pages": 20,
+    "scope": "Имеет приоритет для перечисленных в поправке положений Rev. 7."
   },
   "ungm_pph_2022": {
     "title": "UNGM · Procurement Practitioner’s Handbook",
+    "organization": "UN HLCM Procurement Network / UNGM",
+    "embedding_title": "UNGM • UN Procurement Practitioner's Handbook • February 2022",
     "edition": "Февраль 2022 года",
     "url": "https://www.ungm.org/Shared/KnowledgeCenter/Document?documentId=1294233&widgetId=3518",
-    "pdf_pages": 215
+    "pdf_pages": 215,
+    "scope": "Общий справочник практик системы ООН. Пороги и полномочия определяет соответствующая организация."
   }
 }

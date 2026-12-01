@@ -1,0 +1,3060 @@
+{
+  "dataset": "benchmark/d2_dev.jsonl",
+  "questions": 9,
+  "full_translation_median_warm_s": 2.088722874497762,
+  "variants": [
+    {
+      "id": "baseline",
+      "configuration": "E5-small, 240/40, русский",
+      "recall_at_3": 0.4444444444444444,
+      "recall_at_5": 0.4444444444444444,
+      "mrr_at_5": 0.24074074074074073,
+      "results": [
+        {
+          "id": "dev-s01",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 63
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 115
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 85
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 68
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 45
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333
+        },
+        {
+          "id": "dev-s02",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 88
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 93
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 19
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 156
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 18
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s03",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 135
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 32
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 4
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 24
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s04",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 111
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 119
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 164
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 150
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 113
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5
+        },
+        {
+          "id": "dev-s05",
+          "ranked_pages": [
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 75
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 42
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 51
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 115
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 55
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333
+        },
+        {
+          "id": "dev-s06",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 115
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 103
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 115
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 1
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s07",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 188
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 110
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 20
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 158
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 131
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s08",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 135
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 79
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 75
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 24
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 173
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s09",
+          "ranked_pages": [
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 133
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 157
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 74
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 4
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 135
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "configuration": "E5-small, 240/40, русский и документ",
+      "recall_at_3": 0.5555555555555556,
+      "recall_at_5": 0.7777777777777778,
+      "mrr_at_5": 0.4203703703703704,
+      "results": [
+        {
+          "id": "dev-s01",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 63
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 115
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 85
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 68
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 45
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333
+        },
+        {
+          "id": "dev-s02",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 88
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 93
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 156
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 92
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 70
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25
+        },
+        {
+          "id": "dev-s03",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 5
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 14
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 6
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 13
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s04",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 111
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 119
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 164
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 150
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 113
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5
+        },
+        {
+          "id": "dev-s05",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 42
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 51
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 115
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 173
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 81
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5
+        },
+        {
+          "id": "dev-s06",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 115
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 103
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 125
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 104
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.2
+        },
+        {
+          "id": "dev-s07",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 188
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 110
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 158
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 131
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 109
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s08",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 13
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 14
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 15
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 20
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s09",
+          "ranked_pages": [
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 133
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 4
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 135
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 118
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 125
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        }
+      ]
+    },
+    {
+      "id": "translate_240",
+      "configuration": "E5-small, 240/40, перевод и документ",
+      "recall_at_3": 0.8888888888888888,
+      "recall_at_5": 0.8888888888888888,
+      "mrr_at_5": 0.5925925925925926,
+      "results": [
+        {
+          "id": "dev-s01",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 77
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 85
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 70
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 69
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 66
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5
+        },
+        {
+          "id": "dev-s02",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 88
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 92
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 93
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 145
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 156
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5
+        },
+        {
+          "id": "dev-s03",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 10
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 9
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 2
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 6
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333
+        },
+        {
+          "id": "dev-s04",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 119
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 111
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 164
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 150
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 116
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s05",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 51
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 53
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 169
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 63
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 42
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s06",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 150
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 104
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 103
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 149
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 125
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5
+        },
+        {
+          "id": "dev-s07",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 132
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 188
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 136
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 191
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 92
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s08",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 13
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 15
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 20
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 12
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5
+        },
+        {
+          "id": "dev-s09",
+          "ranked_pages": [
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 133
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 120
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 134
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 4
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 211
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        }
+      ]
+    },
+    {
+      "id": "small_windows",
+      "configuration": "E5-small, 110/25, русский и документ",
+      "recall_at_3": 0.5555555555555556,
+      "recall_at_5": 0.6666666666666666,
+      "mrr_at_5": 0.5222222222222223,
+      "results": [
+        {
+          "id": "dev-s01",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 108
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 85
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 86
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 76
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 68
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5
+        },
+        {
+          "id": "dev-s02",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 96
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 156
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 93
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 30
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 90
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s03",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 14
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 10
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 8
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 20
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s04",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 119
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 111
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 164
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 150
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 22
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s05",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 51
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 42
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 115
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 114
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 74
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s06",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 99
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 115
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 89
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 103
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 104
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.2
+        },
+        {
+          "id": "dev-s07",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 29
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 36
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 25
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 69
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 5
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s08",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 13
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 14
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 20
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 18
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s09",
+          "ranked_pages": [
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 133
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 4
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 129
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 118
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 156
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        }
+      ]
+    },
+    {
+      "id": "small_title",
+      "configuration": "E5-small, 110/25, заголовок, русский и документ",
+      "recall_at_3": 0.6666666666666666,
+      "recall_at_5": 0.7777777777777778,
+      "mrr_at_5": 0.6388888888888888,
+      "results": [
+        {
+          "id": "dev-s01",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 85
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 79
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 63
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 96
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 68
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s02",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 90
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 96
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 156
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 88
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 93
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s03",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 10
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 8
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 9
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 2
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.25
+        },
+        {
+          "id": "dev-s04",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 119
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 164
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 13
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 20
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 116
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s05",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 51
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 42
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 18
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 63
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 169
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s06",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 102
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 104
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 13
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 99
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 110
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5
+        },
+        {
+          "id": "dev-s07",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 29
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 36
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 132
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 185
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 69
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s08",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 13
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 12
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 14
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 4
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s09",
+          "ranked_pages": [
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 133
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 129
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 118
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 125
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 120
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        }
+      ]
+    },
+    {
+      "id": "title_240",
+      "configuration": "E5-small, 240/40, заголовок, перевод и документ",
+      "recall_at_3": 0.7777777777777778,
+      "recall_at_5": 0.7777777777777778,
+      "mrr_at_5": 0.6111111111111112,
+      "results": [
+        {
+          "id": "dev-s01",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 69
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 68
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 79
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 77
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 64
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s02",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 92
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 88
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 145
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 93
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 156
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s03",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 9
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 10
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 2
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 6
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5
+        },
+        {
+          "id": "dev-s04",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 119
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 111
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 164
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 165
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 7
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s05",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 51
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 169
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 63
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 53
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 165
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s06",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 149
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 104
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 111
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 150
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 58
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5
+        },
+        {
+          "id": "dev-s07",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 132
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 188
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 47
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 8
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 173
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s08",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 13
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 15
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 20
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 4
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5
+        },
+        {
+          "id": "dev-s09",
+          "ranked_pages": [
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 133
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 211
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 120
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 134
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 207
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        }
+      ]
+    },
+    {
+      "id": "bilingual",
+      "configuration": "E5-small, 110/25, заголовок, среднее двух векторов и документ",
+      "recall_at_3": 0.7777777777777778,
+      "recall_at_5": 0.7777777777777778,
+      "mrr_at_5": 0.7037037037037037,
+      "results": [
+        {
+          "id": "dev-s01",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 85
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 79
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 69
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 66
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 70
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s02",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 96
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 90
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 88
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 145
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 156
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s03",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 10
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 9
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 8
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 2
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.3333333333333333
+        },
+        {
+          "id": "dev-s04",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 119
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 164
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 13
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 111
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 116
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s05",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 51
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 169
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 42
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 18
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 63
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s06",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 104
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 102
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 149
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 107
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 13
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s07",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 132
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 188
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 55
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 184
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 69
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s08",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 13
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 12
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 4
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 10
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s09",
+          "ranked_pages": [
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 133
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 125
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 211
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 129
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 120
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        }
+      ]
+    },
+    {
+      "id": "compact",
+      "configuration": "E5-small, 110/25, заголовок, краткий английский запрос и документ",
+      "recall_at_3": 0.8888888888888888,
+      "recall_at_5": 0.8888888888888888,
+      "mrr_at_5": 0.7222222222222222,
+      "results": [
+        {
+          "id": "dev-s01",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 85
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 70
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 68
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 76
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 69
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s02",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 94
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 92
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 96
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 163
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 93
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5
+        },
+        {
+          "id": "dev-s03",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 10
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 9
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 2
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 6
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5
+        },
+        {
+          "id": "dev-s04",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 111
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 119
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 13
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 164
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 39
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5
+        },
+        {
+          "id": "dev-s05",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 51
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 169
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 18
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 42
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 63
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s06",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 104
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 149
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 13
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 71
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 97
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s07",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 132
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 188
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 18
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 39
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 184
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s08",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 13
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 12
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 4
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 10
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s09",
+          "ranked_pages": [
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 133
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 211
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 125
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 123
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 129
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        }
+      ]
+    },
+    {
+      "id": "small_full_translation",
+      "configuration": "E5-small, 110/25, заголовок, перевод и документ",
+      "recall_at_3": 0.8888888888888888,
+      "recall_at_5": 0.8888888888888888,
+      "mrr_at_5": 0.8888888888888888,
+      "results": [
+        {
+          "id": "dev-s01",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 85
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 76
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 70
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 69
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 68
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s02",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 92
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 96
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 145
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 88
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 90
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s03",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 9
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 10
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 2
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 6
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s04",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 119
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 164
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 111
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 13
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 7
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s05",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 51
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 169
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 42
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 63
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 18
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s06",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 104
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 149
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 102
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 107
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 120
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s07",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 132
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 55
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 188
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 184
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 163
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0
+        },
+        {
+          "id": "dev-s08",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 13
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 12
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 4
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 10
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s09",
+          "ranked_pages": [
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 133
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 211
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 125
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 123
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 134
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        }
+      ]
+    },
+    {
+      "id": "small_metadata",
+      "configuration": "E5-small, 110/25, заголовок, перевод, документ и точный номер",
+      "questions": 9,
+      "recall_at_3": 0.8888888888888888,
+      "recall_at_5": 0.8888888888888888,
+      "mrr_at_5": 0.8888888888888888,
+      "results": [
+        {
+          "id": "dev-s01",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 85,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=85",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 76,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=76",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 70,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=70",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 69,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=69",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 68,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=68",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s02",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 92,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=92",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 96,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=96",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 145,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=145",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 88,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=88",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 90,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=90",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s03",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 9,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=9",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 10,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=10",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=1",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 2,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=2",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 6,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=6",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s04",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 119,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=119",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 164,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=164",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 111,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=111",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 13,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=13",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 7,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=7",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s05",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 51,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=51",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 169,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=169",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 42,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=42",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 63,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=63",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 18,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=18",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s06",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 104,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=104",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 149,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=149",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 102,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=102",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 107,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=107",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 120,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=120",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s07",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 132,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=132",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 55,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=55",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 188,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=188",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 184,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=184",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 163,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=163",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        {
+          "id": "dev-s08",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 13,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=13",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=1",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 12,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=12",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 4,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=4",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 10,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=10",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s09",
+          "ranked_pages": [
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 133,
+              "url": "https://www.ungm.org/Shared/KnowledgeCenter/Document?documentId=1294233&widgetId=3518#page=133",
+              "local_pdf": "pdfs/ungm_pph_2022.pdf"
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 211,
+              "url": "https://www.ungm.org/Shared/KnowledgeCenter/Document?documentId=1294233&widgetId=3518#page=211",
+              "local_pdf": "pdfs/ungm_pph_2022.pdf"
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 125,
+              "url": "https://www.ungm.org/Shared/KnowledgeCenter/Document?documentId=1294233&widgetId=3518#page=125",
+              "local_pdf": "pdfs/ungm_pph_2022.pdf"
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 123,
+              "url": "https://www.ungm.org/Shared/KnowledgeCenter/Document?documentId=1294233&widgetId=3518#page=123",
+              "local_pdf": "pdfs/ungm_pph_2022.pdf"
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 134,
+              "url": "https://www.ungm.org/Shared/KnowledgeCenter/Document?documentId=1294233&widgetId=3518#page=134",
+              "local_pdf": "pdfs/ungm_pph_2022.pdf"
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        }
+      ]
+    },
+    {
+      "id": "base_metadata",
+      "configuration": "E5-base, 110/25, заголовок, перевод, документ и точный номер",
+      "questions": 9,
+      "recall_at_3": 0.7777777777777778,
+      "recall_at_5": 0.7777777777777778,
+      "mrr_at_5": 0.7222222222222222,
+      "results": [
+        {
+          "id": "dev-s01",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 85,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=85",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 82,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=82",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 70,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=70",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 102,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=102",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 72,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=72",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s02",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 83,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=83",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 94,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=94",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 88,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=88",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 90,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=90",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 93,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=93",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        {
+          "id": "dev-s03",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 9,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=9",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=1",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 10,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=10",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 2,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=2",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 8,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=8",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s04",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 164,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=164",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 119,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=119",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 111,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=111",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 113,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=113",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 13,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=13",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.5
+        },
+        {
+          "id": "dev-s05",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 51,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=51",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 169,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=169",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 4,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=4",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 49,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=49",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 53,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=53",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s06",
+          "ranked_pages": [
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 104,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=104",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 103,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=103",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 110,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=110",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 68,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=68",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            },
+            {
+              "doc_id": "un_secretariat_pm_2024",
+              "pdf_page": 62,
+              "url": "https://www.un.org/procurement/sites/default/files/2025/June%202025/procurement-manual-english.pdf#page=62",
+              "local_pdf": "pdfs/un_secretariat_pm_2024.pdf"
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s07",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 25,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=25",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 132,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=132",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 33,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=33",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 188,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=188",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            },
+            {
+              "doc_id": "unops_pm_rev7",
+              "pdf_page": 129,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf#page=129",
+              "local_pdf": "pdfs/unops_pm_rev7.pdf"
+            }
+          ],
+          "recall_at_3": 0.0,
+          "recall_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        {
+          "id": "dev-s08",
+          "ranked_pages": [
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 13,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=13",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 4,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=4",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 12,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=12",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 10,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=10",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            },
+            {
+              "doc_id": "unops_ar_2024_07",
+              "pdf_page": 1,
+              "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf#page=1",
+              "local_pdf": "pdfs/unops_ar_2024_07.pdf"
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        },
+        {
+          "id": "dev-s09",
+          "ranked_pages": [
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 133,
+              "url": "https://www.ungm.org/Shared/KnowledgeCenter/Document?documentId=1294233&widgetId=3518#page=133",
+              "local_pdf": "pdfs/ungm_pph_2022.pdf"
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 4,
+              "url": "https://www.ungm.org/Shared/KnowledgeCenter/Document?documentId=1294233&widgetId=3518#page=4",
+              "local_pdf": "pdfs/ungm_pph_2022.pdf"
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 129,
+              "url": "https://www.ungm.org/Shared/KnowledgeCenter/Document?documentId=1294233&widgetId=3518#page=129",
+              "local_pdf": "pdfs/ungm_pph_2022.pdf"
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 211,
+              "url": "https://www.ungm.org/Shared/KnowledgeCenter/Document?documentId=1294233&widgetId=3518#page=211",
+              "local_pdf": "pdfs/ungm_pph_2022.pdf"
+            },
+            {
+              "doc_id": "ungm_pph_2022",
+              "pdf_page": 45,
+              "url": "https://www.ungm.org/Shared/KnowledgeCenter/Document?documentId=1294233&widgetId=3518#page=45",
+              "local_pdf": "pdfs/ungm_pph_2022.pdf"
+            }
+          ],
+          "recall_at_3": 1.0,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0
+        }
+      ]
+    }
+  ]
+}

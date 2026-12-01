@@ -2,3 +2,6 @@ __pycache__/
 .venv/
 .env
 .streamlit/secrets.toml
+/.runtime
+/models
+/data/
