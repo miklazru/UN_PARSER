@@ -1,0 +1,25 @@
+{
+  "un_secretariat_pm_2024": {
+    "title": "Секретариат ООН · Procurement Manual",
+    "edition": "Редакция от 30 июня 2024 года",
+    "url": "https://www.un.org/Depts/ptd/sites/www.un.org.Depts.ptd/files/files/attachment/page/pdf/pm.pdf"
+  },
+  "unops_pm_rev7": {
+    "title": "UNOPS · Procurement Manual",
+    "edition": "Revision 7",
+    "url": "https://content.unops.org/service-Line-Documents/Procurement/UNOPS-Procurement-Manual-2021_EN.pdf",
+    "pdf_pages": 195
+  },
+  "unops_ar_2024_07": {
+    "title": "UNOPS · Authoritative Revision 2024/07",
+    "edition": "Поправка от 20 сентября 2024 года",
+    "url": "https://content.unops.org/service-Line-Documents/Procurement/Authoritative-Revision-Ref.-2024_07-Immediate-Changes-to-Procurement-Policy.pdf",
+    "pdf_pages": 20
+  },
+  "ungm_pph_2022": {
+    "title": "UNGM · Procurement Practitioner’s Handbook",
+    "edition": "Февраль 2022 года",
+    "url": "https://www.ungm.org/Shared/KnowledgeCenter/Document?documentId=1294233&widgetId=3518",
+    "pdf_pages": 215
+  }
+}
