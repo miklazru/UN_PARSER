@@ -20,5 +20,16 @@
     "hallucination_rate": 0.25,
     "source_access_issues": 3,
     "answers_sha256": "d2b4e3217541e2d9eae1bc1a6edcff1d7d3e05352b813474599b753902210884"
+  },
+  {
+    "system": "v1_d3",
+    "status": "draft_not_final",
+    "n": 12,
+    "passed": 7,
+    "pass_rate": 0.5833333333333334,
+    "hallucinated": 5,
+    "hallucination_rate": 0.4166666666666667,
+    "source_access_issues": 0,
+    "answers_sha256": "6859388cc3e5a4b501923486b6733f9c426e6aa402481312ad41e2822eb19c95"
   }
 ]

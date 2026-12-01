@@ -1,0 +1,71 @@
+{
+  "task": "D2 document-list-only baseline",
+  "model": "qwen2.5:7b",
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "ollama_version": "0.40.19",
+  "python": "3.11.15",
+  "platform": "macOS-15.6.1-arm64-arm-64bit",
+  "dataset_sha256": "5994dcdeef580249b100d3698744f36eb5abfb3c882ca1021dbb3ac6b9fa8551",
+  "documents_sha256": "fb8c5b5282e18e44856100608a268b6181bafdd5b636a870e0129f3630f2ff60",
+  "runner_sha256": "2d4e156164f6dda647aadbbec864c97269772b97b4b5218751301d9e6eb0d9a2",
+  "helper_sha256": "364d7814906444890512031e43e1491e3a4251522a98607e64990f18b33ca5e0",
+  "prompt": "Найди источники для запроса о закупочных регламентах.\nТы получаешь только перечень документов, без их текста и без веб-поиска.\nПредложи до пяти уникальных PDF-страниц по убыванию релевантности.\nИспользуй doc_id из перечня. Нумерация PDF начинается с 1.\nЕсли не можешь предложить источники, верни пустой список.\nВерни только JSON:\n{\"ranked_pages\": [{\"doc_id\": \"...\", \"pdf_page\": 1}]}\n",
+  "catalog": {
+    "un_secretariat_pm_2024": {
+      "title": "Секретариат ООН · Procurement Manual",
+      "edition": "Редакция от 30 июня 2024 года",
+      "pdf_pages": 174
+    },
+    "unops_pm_rev7": {
+      "title": "UNOPS · Procurement Manual",
+      "edition": "Revision 7",
+      "pdf_pages": 195
+    },
+    "unops_ar_2024_07": {
+      "title": "UNOPS · Authoritative Revision 2024/07",
+      "edition": "Поправка от 20 сентября 2024 года",
+      "pdf_pages": 20
+    },
+    "ungm_pph_2022": {
+      "title": "UNGM · Procurement Practitioner’s Handbook",
+      "edition": "Февраль 2022 года",
+      "pdf_pages": 215
+    }
+  },
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 512
+  },
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "ranked_pages": {
+        "type": "array",
+        "maxItems": 5,
+        "items": {
+          "type": "object",
+          "properties": {
+            "doc_id": {
+              "type": "string"
+            },
+            "pdf_page": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "doc_id",
+            "pdf_page"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "ranked_pages"
+    ],
+    "additionalProperties": false
+  }
+}
