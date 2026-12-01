@@ -15,6 +15,35 @@ python -m streamlit run app.py
 
 Интерфейс по умолчанию открывается как явно помеченный макет с тремя подготовленными ответами. Кнопки в боковой панели показывают ответ про порог RFQ, поиск раздела про опоздавшие заявки и запрос недостающих сведений о тендере. Вопросы макета не входят в тестовый набор D3.
 
+## Локальный запуск V1
+
+V1 подключается через `QA_BACKEND_MODULE=qa_backend`. Модуль возвращает идентификаторы из `documents.json` и использует выбранную в Streamlit модель для генерации. Для локального запуска с Qwen 2.5 7B задайте `QA_OLLAMA_MODEL`.
+
+```bash
+QA_BACKEND_MODULE=qa_backend QA_OLLAMA_MODEL=qwen2.5:7b \
+  .venv/bin/python -m streamlit run app.py --server.address 127.0.0.1
+```
+
+Если Ollama уже установлена, запустите в отдельном терминале `ollama serve` и скачайте модель командой `ollama pull qwen2.5:7b`. На macOS можно использовать распакованную сборку Ollama в каталоге `.runtime` и хранить модель в папке проекта.
+
+```bash
+OLLAMA_MODELS="$PWD/models/ollama" OLLAMA_HOST=127.0.0.1:11434 OLLAMA_NO_CLOUD=1 \
+  .runtime/Ollama.app/Contents/Resources/ollama serve
+```
+
+Перевод русского запроса выполняется в локальной Ollama независимо от выбранной модели генерации. Значения по умолчанию для `OLLAMA_URL` и `OLLAMA_MODEL` — `http://127.0.0.1:11434` и `qwen2.5:7b`. CLI использует их и для генерации. Если Ollama недоступна, поиск использует исходный запрос.
+
+Для подготовки индекса положите источники из `documents.json` в `data/pdfs/<doc_id>.pdf`. В `models/multilingual-e5-small/` нужны `tokenizer.json` и `onnx/model.onnx`, сохранённый как `model.onnx`, из [ревизии E5-small 614241f](https://huggingface.co/intfloat/multilingual-e5-small/tree/614241f622f53c4eeff9890bdc4f31cfecc418b3). Запускайте команды из корня репозитория.
+
+```bash
+.venv/bin/python -m rag_v1 extract
+.venv/bin/python -m rag_v1 build
+.venv/bin/python -m rag_v1 search 'Где находится таблица 2 поправки UNOPS 2024/07?'
+.venv/bin/python -m rag_v1 evaluate benchmark/d2_test.jsonl
+```
+
+Постраничный корпус `data/pages.jsonl` и фрагменты `data/chunks.jsonl` доступны остальным версиям. Для выдачи сырых фрагментов по косинусному сходству используйте `get_index().search(question, top_k=10, unique_pages=False, use_metadata=False, translate_query=False)` из `rag_v1.answer`. [Сравнение вариантов поиска и результаты V1](V1_RESULTS.md)
+
 ## Подключение ассистентов команды
 
 Положите Python-модуль с реализациями в корень проекта и задайте его имя в `QA_BACKEND_MODULE`. Например, для `qa_backend.py` выполните:
