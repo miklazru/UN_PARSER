@@ -36,6 +36,8 @@ def mrr(value):
 
 
 def main():
+    d1_summary = load(RUNS / "d1_summary.json") or []
+    d1_by_system = {item["system"]: item for item in d1_summary}
     d3_summary = load(RUNS / "d3_summary.draft.json") or []
     d3_by_system = {item["system"]: item for item in d3_summary}
     if len(d3_by_system) != len(d3_summary):
@@ -51,6 +53,9 @@ def main():
     provenance = []
 
     for name, key, d2_path in SYSTEMS:
+        d1 = d1_by_system.get(key.replace("_d3", "_d1"))
+        if d1 and d1["n"] != 12:
+            raise ValueError(f"{name}: ожидалось 12 вопросов D1")
         d2 = load(d2_path)
         d3 = d3_by_system.get(key)
 
@@ -76,7 +81,11 @@ def main():
 
         row = [
             name,
-            "—",
+            # "—",
+            (
+                rate(d1["pass_rate"])
+                + (" (черновик)" if d1["status"] != "human_checked" else "")
+            ) if d1 else "—",
             str(d2["questions"]) if d2 else "—",
             rate(d2.get("recall_at_3")) if d2 else "—",
             rate(d2.get("recall_at_5")) if d2 else "—",
@@ -90,6 +99,7 @@ def main():
         table.append(row)
         provenance.append({
             "system": name,
+            "d1_source": d1["review_source"] if d1 else None,
             "d2_source": str(d2_path.relative_to(ROOT)) if d2 else None,
             "d3_source": "runs/d3_summary.draft.json" if d3 else None,
             "d3_key": key if d3 else None,
@@ -117,7 +127,8 @@ def main():
         "- Заявления о доступе — случаи, когда модель утверждает, что проверяла недоступные ей источники. Этот показатель считается отдельно от галлюцинаций.",
         "- D2: RAG ищет в PDF; бейзлайны получают только перечень документов.",
         "- Прочерк означает отсутствие оценки, а не нулевой результат.",
-        "- D1 пока не подключён к этой сводке.",
+        # "- D1 пока не подключён к этой сводке.",
+        "- D1: доля ответов со всеми обязательными фактами; черновые оценки требуют проверки.",
         "- Dev-наборы исключены. Настройки систем могут различаться.",
         "",
     ]
