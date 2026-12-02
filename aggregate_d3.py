@@ -54,19 +54,30 @@ def main():
             if not isinstance(row.get("reason"), str) or not row["reason"].strip():
                 raise ValueError(f"{row['id']}: нужно обоснование")
 
-            if reviewed.exists():
-                if row.get("review_status") != "human_checked":
-                    raise ValueError(f"{row['id']}: не отмечена проверка человеком")
-                if not str(row.get("human_reviewer", "")).strip():
-                    raise ValueError(f"{row['id']}: не указан human_reviewer")
+            human_checked = row.get("review_status") == "human_checked"
+            if reviewed.exists() and not human_checked:
+                raise ValueError(f"{row['id']}: не отмечена проверка человеком")
+            if human_checked and not str(row.get("human_reviewer", "")).strip():
+                raise ValueError(f"{row['id']}: не указан human_reviewer")
+            if type(row.get("source_access_issue", False)) is not bool:
+                raise ValueError(f"{row['id']}: source_access_issue должен быть true или false")
 
         n = len(reviews)
         passed = sum(r["pass"] for r in reviews)
         hallucinated = sum(bool(r["unsupported_claims"]) for r in reviews)
 
+        human_reviewed = sum(row.get("review_status") == "human_checked" for row in reviews)
+        status = "draft_not_final"
+        if human_reviewed == n:
+            status = "human_checked"
+        elif human_reviewed:
+            status = "partially_human_checked"
+
         result = {
             "system": folder.name,
-            "status": "human_checked" if reviewed.exists() else "draft_not_final",
+            "status": status,
+            "human_reviewed": human_reviewed,
+            "source_access_issues": sum(row.get("source_access_issue", False) for row in reviews),
             "n": n,
             "passed": passed,
             "pass_rate": passed / n,

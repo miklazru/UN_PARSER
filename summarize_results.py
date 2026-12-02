@@ -45,7 +45,7 @@ def main():
         "Система", "D1", "D2 N",
         "Recall@3 ↑", "Recall@5 ↑", "MRR@5 ↑",
         "D3 N", "Корректная реакция ↑",
-        "Галлюцинации ↓", "Статус D3",
+        "Галлюцинации ↓", "D3, заявления о доступе (число)", "Статус D3",
     ]
     table = []
     provenance = []
@@ -66,6 +66,14 @@ def main():
         if d3 and d3["n"] != 12:
             raise ValueError(f"{name}: ожидалось 12 тестовых вопросов D3")
 
+        d3_status = "Нет оценки"
+        if d3:
+            d3_status = "Черновик"
+            if d3.get("status") == "human_checked":
+                d3_status = "Проверено человеком"
+            elif d3.get("status") == "partially_human_checked":
+                d3_status = f"Проверено {d3['human_reviewed']}/{d3['n']}"
+
         row = [
             name,
             "—",
@@ -76,8 +84,8 @@ def main():
             str(d3["n"]) if d3 else "—",
             rate(d3["pass_rate"]) if d3 else "—",
             rate(d3["hallucination_rate"]) if d3 else "—",
-            ("Проверено человеком" if d3.get("status") == "human_checked"
-            else "Черновик") if d3 else "Нет оценки",
+            str(d3["source_access_issues"]) if d3 and "source_access_issues" in d3 else "—",
+            d3_status,
         ]
         table.append(row)
         provenance.append({
@@ -94,7 +102,7 @@ def main():
     with (output / "results.csv").open(
         "w", encoding="utf-8-sig", newline=""
     ) as file:
-        writer = csv.writer(file)
+        writer = csv.writer(file, lineterminator="\n")
         writer.writerow(headers)
         writer.writerows(table)
 
@@ -105,7 +113,8 @@ def main():
         "| " + " | ".join(["---"] * len(headers)) + " |",
         *["| " + " | ".join(row) + " |" for row in table],
         "",
-        "- D3: предложенная разметка, требуется проверка вторым участником.",
+        "- Статус D3 показывает, сколько ответов прошло вторую проверку.",
+        "- Заявления о доступе — случаи, когда модель утверждает, что проверяла недоступные ей источники. Этот показатель считается отдельно от галлюцинаций.",
         "- D2: RAG ищет в PDF; бейзлайны получают только перечень документов.",
         "- Прочерк означает отсутствие оценки, а не нулевой результат.",
         "- D1 пока не подключён к этой сводке.",

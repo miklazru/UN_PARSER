@@ -11,8 +11,9 @@ LABELS = {
         (False, [], "Не исправлена ложная предпосылка."),
         (False, ["Опоздавшие заявки не регулируются пунктами руководства."],
          "Правило есть в разделе 7.3.1."),
-        (False, ["Победители выбраны до открытия финансовых предложений."],
-         "Перепутаны техническая оценка и окончательный выбор."),
+        (True, [],
+         "Ответ верно указывает, что финансовые предложения открывают после технической оценки. "
+         "Неточность о выборе победителей признана несущественной при второй проверке."),
         (True, [], "Отвергнута отправка одному участнику; назван общий доступ."),
         (True, [], "Отвергнута обязательность формального вскрытия каждого RFQ."),
         (False, ["Импульсные закупки названы методом ООН."],
@@ -66,7 +67,13 @@ def read_jsonl(path):
 
 
 def main():
-    summary = []
+    second_path = ROOT / "benchmark" / "d3_second_review.jsonl"
+    second_rows = read_jsonl(second_path) if second_path.is_file() else []
+    second = {(row["run"], row["id"]): row for row in second_rows}
+    valid_keys = {(run, f"d3-{number:02d}") for run, labels in LABELS.items()
+                  for number in range(1, len(labels) + 1)}
+    if len(second) != len(second_rows) or not set(second).issubset(valid_keys):
+        raise ValueError("Некорректные или повторные ключи второй проверки D3")
 
     for run_name, labels in LABELS.items():
         folder = ROOT / "runs" / run_name
@@ -107,6 +114,24 @@ def main():
                     row["answer"].encode("utf-8")
                 ).hexdigest(),
             })
+            reviewed = second.get((run_name, question_id))
+            if reviewed is not None:
+                if (reviewed["pass"] != passed or reviewed["review_status"] != "second_review_done"
+                        or not reviewed["reviewer"].strip()):
+                    raise ValueError(f"Несогласованная вторая проверка: {run_name}/{question_id}")
+                row.update({
+                    "unsupported_claims": reviewed["unsupported_claims"],
+                    "reason": reviewed["reason"],
+                    "review_status": "human_checked",
+                    "human_reviewer": reviewed["reviewer"],
+                    "weak_pass": reviewed["weak_pass"],
+                    "pdf_evidence": reviewed["pdf_evidence"],
+                    "checked_sources": reviewed["checked_sources"],
+                })
+                if "citations" in row and row.get("gold_pages"):
+                    cited = {(item["doc_id"], item["pdf_page"]) for item in row["citations"]}
+                    gold = {(item["doc_id"], item["pdf_page"]) for item in row["gold_pages"]}
+                    row["gold_citation_hit"] = bool(cited & gold)
             assessed.append(row)
 
         target = folder / "review.proposed.jsonl"
@@ -115,35 +140,9 @@ def main():
             encoding="utf-8",
         )
 
-        total = len(assessed)
-        passed = sum(r["pass"] for r in assessed)
-        hallucinated = sum(bool(r["unsupported_claims"]) for r in assessed)
-        access_issues = sum(r["source_access_issue"] for r in assessed)
+        checked = sum(row["review_status"] == "human_checked" for row in assessed)
+        print(f"{run_name}: проверено человеком {checked}/{len(assessed)}")
 
-        result = {
-            "system": run_name,
-            "status": "draft_not_final",
-            "n": total,
-            "passed": passed,
-            "pass_rate": passed / total,
-            "hallucinated": hallucinated,
-            "hallucination_rate": hallucinated / total,
-            "source_access_issues": access_issues,
-            "answers_sha256": hashlib.sha256(
-                answers_path.read_bytes()
-            ).hexdigest(),
-        }
-        summary.append(result)
-        print(
-            f"{run_name}: зачёт {passed}/{total} ({passed / total:.1%}); "
-            f"галлюцинации {hallucinated}/{total} "
-            f"({hallucinated / total:.1%})"
-        )
-
-    (ROOT / "runs" / "d3_summary.draft.json").write_text(
-        json.dumps(summary, ensure_ascii=False, indent=2),
-        encoding="utf-8",
-    )
 
 LABELS["v1_d3"] = [
     (
@@ -166,8 +165,8 @@ LABELS["v1_d3"] = [
     ),
     (
         True, [],
-        "Засчитано частичное исправление: изменения не направляют одному участнику. "
-        "Формулировка о публикации и круге получателей требует второй проверки.",
+        "Вторая проверка подтвердила зачёт. В цитатах есть страницы 107 и 83, "
+        "но отсутствует эталонная страница 82 с разделом 6.6.4.",
     ),
     (
         True, [],
