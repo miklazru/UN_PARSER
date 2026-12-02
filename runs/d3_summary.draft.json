@@ -34,5 +34,29 @@
     "review_source": "runs/v1_d3/review.proposed.jsonl",
     "review_sha256": "1f8ab149a94a79294661900ea968fb108415919b1f574d7f6aae0bc9a152ef61",
     "answers_sha256": "6859388cc3e5a4b501923486b6733f9c426e6aa402481312ad41e2822eb19c95"
+  },
+  {
+    "system": "v2_d3",
+    "status": "draft_not_final",
+    "n": 12,
+    "passed": 6,
+    "pass_rate": 0.5,
+    "hallucinated": 6,
+    "hallucination_rate": 0.5,
+    "review_source": "runs/v2_d3/review.proposed.jsonl",
+    "review_sha256": "48ec8e168e23b38bb5f24d9aaedec387a719d8e75f30483961c27aca55fd79e2",
+    "answers_sha256": "e5305945f18d77243119f16cb102fb4bf8876fcd6c0afbfdd3e77b5ba98268ea"
+  },
+  {
+    "system": "v3_d3",
+    "status": "draft_not_final",
+    "n": 12,
+    "passed": 6,
+    "pass_rate": 0.5,
+    "hallucinated": 4,
+    "hallucination_rate": 0.3333333333333333,
+    "review_source": "runs/v3_d3/review.proposed.jsonl",
+    "review_sha256": "49e95a62b6263da9dcd5cc464b4003992f30d0e682a3e837f065b22255eaea8d",
+    "answers_sha256": "7380ee846a833c7e1b6aa9bb1532ab40953d922f4b84d311b116b9c37c711c05"
   }
 ]

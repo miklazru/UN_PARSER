@@ -19,14 +19,14 @@
   },
   {
     "system": "V2",
-    "d2_source": null,
-    "d3_source": null,
-    "d3_key": null
+    "d2_source": "runs/v2/d2_test.json",
+    "d3_source": "runs/d3_summary.draft.json",
+    "d3_key": "v2_d3"
   },
   {
     "system": "V3",
-    "d2_source": null,
-    "d3_source": null,
-    "d3_key": null
+    "d2_source": "runs/v3/d2_test.json",
+    "d3_source": "runs/d3_summary.draft.json",
+    "d3_key": "v3_d3"
   }
 ]
