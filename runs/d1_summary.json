@@ -1,0 +1,57 @@
+[
+  {
+    "system": "qwen_d1",
+    "n": 12,
+    "passed": 3,
+    "pass_rate": 0.25,
+    "status": "draft_not_final",
+    "review_source": "runs/qwen_d1/review.proposed.jsonl",
+    "review_sha256": "a25f3605e4f157eaad0c560daad610fb57bdf16ac040ad8643e5ecd3447c85a6",
+    "answers_sha256": "dce96195eade769bbfe0ce4fd9fce9bd467b87f0e7dd0160bace62827ae62717",
+    "dataset_sha256": "481abbc9c4a4fec0a70cf5ddd98639b74d756b6eec7e564e63badab04a4115f9"
+  },
+  {
+    "system": "llama_d1",
+    "n": 12,
+    "passed": 1,
+    "pass_rate": 0.08333333333333333,
+    "status": "draft_not_final",
+    "review_source": "runs/llama_d1/review.proposed.jsonl",
+    "review_sha256": "74d6dfa65ba04afd3fe8f0d038beff71e8cf1a2a57ba91ff01611c6fbec89017",
+    "answers_sha256": "7a0fd5d35baa3cbc050eca0da0217571ae444f4493ae0702069fc5893d2babf9",
+    "dataset_sha256": "481abbc9c4a4fec0a70cf5ddd98639b74d756b6eec7e564e63badab04a4115f9"
+  },
+  {
+    "system": "v1_d1",
+    "n": 12,
+    "passed": 8,
+    "pass_rate": 0.6666666666666666,
+    "status": "draft_not_final",
+    "review_source": "runs/v1_d1/review.proposed.jsonl",
+    "review_sha256": "167b915e9b01e943c4aae93306b132f15f38c2c350537deacbf953e6af4397b1",
+    "answers_sha256": "bf3e2e7bb9bdb180628d30f949a5a904069729a8df8f63591c72a0e85e1e32ac",
+    "dataset_sha256": "481abbc9c4a4fec0a70cf5ddd98639b74d756b6eec7e564e63badab04a4115f9"
+  },
+  {
+    "system": "v2_d1",
+    "n": 12,
+    "passed": 9,
+    "pass_rate": 0.75,
+    "status": "draft_not_final",
+    "review_source": "runs/v2_d1/review.proposed.jsonl",
+    "review_sha256": "d5cf7c096a8ef67a8bcb2948a3edbf58504feac5bba2daa230b0743c5201239e",
+    "answers_sha256": "cc8872705ce9320b8fb28497c7a5548295fadd716b0b142d38c5c0fed30df0ee",
+    "dataset_sha256": "481abbc9c4a4fec0a70cf5ddd98639b74d756b6eec7e564e63badab04a4115f9"
+  },
+  {
+    "system": "v3_d1",
+    "n": 12,
+    "passed": 10,
+    "pass_rate": 0.8333333333333334,
+    "status": "draft_not_final",
+    "review_source": "runs/v3_d1/review.proposed.jsonl",
+    "review_sha256": "df315096757307e4f9edc37d081b0d8ede61184484636d8fd6c86ae8759f49c0",
+    "answers_sha256": "2348e0aa8081a681bd188abd752287c00755ab3be06ed6ea834a37b578bbb951",
+    "dataset_sha256": "481abbc9c4a4fec0a70cf5ddd98639b74d756b6eec7e564e63badab04a4115f9"
+  }
+]
